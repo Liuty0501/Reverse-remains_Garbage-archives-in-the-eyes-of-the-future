@@ -20,3 +20,30 @@ It provides two interaction modes:
 └─ assets/
    ├─ videos/                         # keep only small demo videos here
    └─ fonts/
+
+Requirements
+
+Python 3.9+ (recommended: 3.10 / 3.11)
+
+A camera (default index: 0)
+
+Dependencies:
+
+ultralytics
+
+opencv-python
+
+numpy
+
+Pillow
+
+Install
+pip install -r requirements.txt
+
+
+Example requirements.txt:
+
+ultralytics
+opencv-python
+numpy
+Pillow
